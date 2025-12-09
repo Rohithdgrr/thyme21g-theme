@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Extension",
+      "type": "extensionHost",
+      "request": "launch",
+      "args": [
+        "--enable-proposed-api"
+      ],
+      "outFiles": [
+        "${workspaceFolder}/out/**/*.js"
+      ],
+      "preLaunchTask": "${defaultBuildTask}",
+      "postDebugTask": "${defaultPostDebugTask}"
+    },
+    {
+      "name": "Run Extension (Web)",
+      "type": "pwa-extensionHost",
+      "request": "launch",
+      "args": [
+        "--enable-proposed-api"
+      ]
+    }
+  ]
+}

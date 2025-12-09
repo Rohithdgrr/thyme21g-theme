@@ -1,0 +1,34 @@
+{
+  "name": "thyme21g-theme",
+  "displayName": "Thyme21g Theme",
+  "description": "A muted yet vibrant theme with blues, oranges, greens, reds, purple, and white",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Thyme21g",
+        "uiTheme": "vs-dark",
+        "path": "./themes/thyme21g-color-theme.json"
+      }
+    ]
+  },
+  "icon": "images/color.png",
+  "publisher": "rohithdgrr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rohithdgrr/thyme21g-theme"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "thyme",
+    "colorful",
+    "vibrant"
+  ]
+}
