@@ -219,14 +219,11 @@ If you find any issues with syntax highlighting or color contrast, please [open 
 
 <div align="center">
 
-### JavaScript/React
-<img src="https://raw.githubusercontent.com/Rohithdgrr/thyme21g-theme/main/images/js-preview.png" width="80%" alt="JavaScript Preview" />
+### Screenshot 1
+<img src="https://raw.githubusercontent.com/Rohithdgrr/thyme21g-theme/main/images/screenshot1.png" width="80%" alt="Thyme21g Theme Screenshot 1" />
 
-### Python
-<img src="https://raw.githubusercontent.com/Rohithdgrr/thyme21g-theme/main/images/python-preview.png" width="80%" alt="Python Preview" />
-
-### Terminal
-<img src="https://raw.githubusercontent.com/Rohithdgrr/thyme21g-theme/main/images/terminal-preview.png" width="80%" alt="Terminal Preview" />
+### Screenshot 2
+<img src="https://raw.githubusercontent.com/Rohithdgrr/thyme21g-theme/main/images/screenshot2.png" width="80%" alt="Thyme21g Theme Screenshot 2" />
 
 </div>
 
